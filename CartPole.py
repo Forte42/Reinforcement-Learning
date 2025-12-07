@@ -17,11 +17,15 @@ import os
 import random
 import warnings
 import numpy as np
+# import tensorflow as tf --This bit of code is now deprecated, keras comes with tensor flow
+# from tensorflow import keras
+# from collections import deque
+# from keras.layers import Dense
+# from keras.models import Sequential
 import tensorflow as tf
 from tensorflow import keras
-from collections import deque
-from keras.layers import Dense
-from keras.models import Sequential
+from tensorflow.keras.layers import Dense
+from tensorflow.keras.models import Sequential
 
 warnings.simplefilter('ignore')
 os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3'
